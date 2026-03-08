@@ -1,0 +1,38 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+input{
+    padding:8px;
+    width:200px;
+}
+
+button{
+    padding:8px;
+    cursor:pointer;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    background:white;
+    margin:10px auto;
+    width:250px;
+    padding:10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.completed{
+    text-decoration: line-through;
+    color:gray;
+}
+
+h1{
+    color:#7d1b98;
+}
